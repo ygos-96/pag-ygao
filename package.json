@@ -1,0 +1,18 @@
+{
+  "name": "pag-ygao",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Projeto Vite com vanilla JavaScript",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/vite": "^4.0.0"
+  },
+  "dependencies": {}
+}
+
